@@ -73,6 +73,9 @@ python3 main.py
 
 Open **http://localhost:8000** in your browser.
 
+> **Local access URL: http://localhost:8000**
+> This only works on your own machine while `python3 main.py` is running.
+
 On first startup, the background job will fetch news and generate posts (~50 seconds). After that, all page loads are instant.
 
 ---
